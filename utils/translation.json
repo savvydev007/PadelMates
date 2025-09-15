@@ -1,0 +1,217 @@
+{
+    "ERROR": "Something went wrong :(",
+    "ACTIVITY_TYPE": {
+        "match": {
+            "en": "match",
+            "sw": "matchen",
+            "dan": "kamp",
+            "spa": "partido",
+            "ara": "مباراة",
+            "nor": "kamp"
+        },
+        "training": {
+            "en": "training",
+            "sw": "träningen",
+            "dan": "træning",
+            "spa": "entrenamiento",
+            "ara": "تدريب",
+            "nor": "trening"
+        },
+        "tournament": {
+            "en": "tournament",
+            "sw": "turneringen",
+            "dan": "turnering",
+            "spa": "torneo",
+            "ara": "بطولة",
+            "nor": "turnering"
+        },
+        "book court": {
+            "en": "booking",
+            "sw": "bokningen",
+            "dan": "booking",
+            "spa": "reserva",
+            "ara": "حجز",
+            "nor": "bestilling"
+        },
+        "activity": {
+            "en": "activity",
+            "sw": "aktiviteten",
+            "dan": "aktivitet",
+            "spa": "actividad",
+            "ara": "نشاط",
+            "nor": "aktivitet"
+        }
+    },
+    "JOIN_REQUEST": {
+        "accepted": {
+            "en": "accepted",
+            "sw": "accepterat",
+            "dan": "accepteret",
+            "spa": "aceptado",
+            "ara": "مقبول",
+            "nor": "akseptert"
+        },
+        "rejected": {
+            "en": "rejected",
+            "sw": "avslagit",
+            "dan": "afvist",
+            "spa": "rechazado",
+            "ara": "مرفوض",
+            "nor": "avvist"
+        },
+        "answered": {
+            "en": "answered",
+            "sw": "besvarats",
+            "dan": "besvaret",
+            "spa": "respondido",
+            "ara": "تم الرد",
+            "nor": "besvart"
+        }
+    },
+    "REMOVE_PLAYER_FROM_ACTIVITY": {
+        "variables": [
+            "CLUB_NAME",
+            "ACTIVITY_TYPE"
+        ],
+        "en": "$CLUB_NAME$ removed you from the $ACTIVITY_TYPE$.",
+        "sw": "$CLUB_NAME$ har tagit bort dig från $ACTIVITY_TYPE$.",
+        "dan": "$CLUB_NAME$ fjernede dig fra $ACTIVITY_TYPE$.",
+        "spa": "$CLUB_NAME$ te ha eliminado de $ACTIVITY_TYPE$.",
+        "ara": "$CLUB_NAME$ أزالك من $ACTIVITY_TYPE$.",
+        "nor": "$CLUB_NAME$ fjernet deg fra $ACTIVITY_TYPE$."
+    },
+    "PLAYER_REFUNDED_SUCCESSFULLY": {
+        "variables": [],
+        "en": "You have been refunded.",
+        "sw": "Du har fått återbetalning.",
+        "dan": "Du er blevet refunderet.",
+        "spa": "Se te ha reembolsado.",
+        "ara": "تم رد الأموال لك.",
+        "nor": "Du har blitt refundert."
+    },
+    "SPOT_AVAILABLE": {
+        "variables": [
+            "NUMBERS",
+            "ACTIVITY_TYPE"
+        ],
+        "en": "$NUMBERS$ spot(s) available, you can join the $ACTIVITY_TYPE$ now.",
+        "sw": "$NUMBERS$ plats(er) tillgänglig(a), du kan nu gå med i $ACTIVITY_TYPE$.",
+        "dan": "$NUMBERS$ plads(er) tilgængelig(e), du kan nu deltage i $ACTIVITY_TYPE$.",
+        "spa": "$NUMBERS$ lugar(es) disponible(s), puedes unirte a $ACTIVITY_TYPE$ ahora.",
+        "ara": "$NUMBERS$ مكان(أماكن) متاحة، يمكنك الآن الانضمام إلى $ACTIVITY_TYPE$.",
+        "nor": "$NUMBERS$ plass(er) tilgjengelig(e), du kan nå bli med i $ACTIVITY_TYPE$."
+    },
+    "UPDATE_JOIN_REQUEST": {
+        "variables": [
+            "CLUB_NAME",
+            "JOIN_REQUEST",
+            "ACTIVITY_TYPE"
+        ],
+        "en": "$CLUB_NAME$ has $JOIN_REQUEST$ your request to join the $ACTIVITY_TYPE$.",
+        "sw": "$CLUB_NAME$ har $JOIN_REQUEST$ din förfrågan att delta i $ACTIVITY_TYPE$.",
+        "dan": "$CLUB_NAME$ har $JOIN_REQUEST$ din anmodning om at deltage i $ACTIVITY_TYPE$.",
+        "spa": "$CLUB_NAME$ ha $JOIN_REQUEST$ tu solicitud para unirte a $ACTIVITY_TYPE$.",
+        "ara": "$CLUB_NAME$ قد $JOIN_REQUEST$ طلبك للانضمام إلى $ACTIVITY_TYPE$.",
+        "nor": "$CLUB_NAME$ har $JOIN_REQUEST$ din forespørsel om å delta i $ACTIVITY_TYPE$."
+    },
+    "ACTIVITY_FULL": {
+        "variables": [
+            "ACTIVITY_TYPE"
+        ],
+        "en": "The $ACTIVITY_TYPE$ is full. Good luck!",
+        "sw": "$ACTIVITY_TYPE$ är full. Lycka till!",
+        "dan": "$ACTIVITY_TYPE$ er fuld. Held og lykke!",
+        "spa": "$ACTIVITY_TYPE$ está lleno. ¡Buena suerte!",
+        "ara": "$ACTIVITY_TYPE$ ممتلئة. حظا طيبا!",
+        "nor": "$ACTIVITY_TYPE$ er full. Lykke til!"
+    },
+    "INVITE_PLAYER": {
+        "variables": [
+            "CLUB_NAME",
+            "ACTIVITY_TYPE"
+        ],
+        "en": "$CLUB_NAME$ invited you to join in the $ACTIVITY_TYPE$.",
+        "sw": "$CLUB_NAME$ har bjudit in dig att delta i $ACTIVITY_TYPE$.",
+        "dan": "$CLUB_NAME$ inviterede dig til at deltage i $ACTIVITY_TYPE$.",
+        "spa": "$CLUB_NAME$ te ha invitado a unirte a $ACTIVITY_TYPE$.",
+        "ara": "$CLUB_NAME$ دعاك للانضمام إلى $ACTIVITY_TYPE$.",
+        "nor": "$CLUB_NAME$ inviterte deg til å delta i $ACTIVITY_TYPE$."
+    },
+    "ADD_PLAYER_BOOK_COURT": {
+        "variables": [
+            "CLUB_NAME",
+            "ACTIVITY_TYPE"
+        ],
+        "en": "$CLUB_NAME$ booked a court for you. Good luck!",
+        "sw": "$CLUB_NAME$ har bokat en bana åt dig. Lycka till!",
+        "dan": "$CLUB_NAME$ har booket en bane til dig. Held og lykke!",
+        "spa": "$CLUB_NAME$ ha reservado una pista para ti. ¡Buena suerte!",
+        "ara": "$CLUB_NAME$ حجز لك ملعبا. حظا طيبا!",
+        "nor": "$CLUB_NAME$ har reservert en bane for deg. Lykke til!"
+    },
+    "CANCELED_MEMBERSHIP": {
+        "variables": [
+            "MEMBERSHIP_NAME"
+        ],
+        "en": "Your membership [$MEMBERSHIP_NAME$] has been cancelled",
+        "sw": "Ditt medlemskap [$MEMBERSHIP_NAME$] har blivit avslutat.",
+        "dan": "Dit medlemskab [$MEMBERSHIP_NAME$] er blevet annulleret.",
+        "spa": "Tu membresía [$MEMBERSHIP_NAME$] ha sido cancelada.",
+        "ara": "تم إلغاء عضويتك [$MEMBERSHIP_NAME$].",
+        "nor": "Ditt medlemskap [$MEMBERSHIP_NAME$] har blitt kansellert."
+    },
+    "ADD_PLAYER_TO_THE_MEMBERSHIP": {
+        "variables": [
+            "MEMBERSHIP_NAME",
+            "CLUB_NAME"
+        ],
+        "en": "You have been added to the $MEMBERSHIP_NAME$ by $CLUB_NAME$.",
+        "sw": "Du har lagts till i $MEMBERSHIP_NAME$ av $CLUB_NAME$",
+        "dan": "Du er blevet føjet til $MEMBERSHIP_NAME$ af $CLUB_NAME$.",
+        "spa": "Has sido agregado a la $MEMBERSHIP_NAME$ por $CLUB_NAME$.",
+        "ara": "لقد تمت إضافتك إلى $MEMBERSHIP_NAME$ بواسطة $CLUB_NAME$.",
+        "nor": "Du er lagt til $MEMBERSHIP_NAME$ av $CLUB_NAME$."
+    },
+    "NOTIFICATION": {
+        "booking": {
+            "en": "Your booking at $date$ for $club_name$ at court $court_name$ has been changed. Click to see the changes",
+            "sw": "Din bokning kl. $date$ för $club_name$ på bana $court_name$ har ändrats. Klicka för att se ändringarna",
+            "dan": "Din booking kl. $date$ for $club_name$ på bane $court_name$ er blevet ændret. Klik for at se ændringerne",
+            "spa": "Tu reserva a las $date$ para $club_name$ en la pista $court_name$ ha sido cambiada. Haz clic para ver los cambios",
+            "ara": "تم تغيير حجزك في $date$ لـ $club_name$ في الملعب $court_name$. انقر لرؤية التغييرات",
+            "nor": "Din booking kl. $date$ for $club_name$ på bane $court_name$ har blitt endret. Klikk for å se endringene"
+        },
+        "Game": {
+            "en": "Your Match at $date$ for $club_name$ at court $court_name$ has been changed. Click to see the changes",
+            "sw": "Din match kl. $date$ för $club_name$ på bana $court_name$ har ändrats. Klicka för att se ändringarna",
+            "dan": "Din kamp kl. $date$ for $club_name$ på bane $court_name$ er blevet ændret. Klik for at se ændringerne",
+            "spa": "Tu partido a las $date$ para $club_name$ en la pista $court_name$ ha sido cambiado. Haz clic para ver los cambios",
+            "ara": "تم تغيير مباراتك في $date$ لـ $club_name$ في الملعب $court_name$. انقر لرؤية التغييرات",
+            "nor": "Din kamp kl. $date$ for $club_name$ på bane $court_name$ har blitt endret. Klikk for å se endringene"
+        },
+        "training": {
+            "en": "Your Training at $date$ for $club_name$ at court $court_name$ has been changed. Click to see the changes",
+            "sw": "Din träning kl. $date$ för $club_name$ på bana $court_name$ har ändrats. Klicka för att se ändringarna",
+            "dan": "Din træning kl. $date$ for $club_name$ på bane $court_name$ er blevet ændret. Klik for at se ændringerne",
+            "spa": "Tu entrenamiento a las $date$ para $club_name$ en la pista $court_name$ ha sido cambiado. Haz clic para ver los cambios",
+            "ara": "تم تغيير تدريبك في $date$ لـ $club_name$ في الملعب $court_name$. انقر لرؤية التغييرات",
+            "nor": "Din trening kl. $date$ for $club_name$ på bane $court_name$ har blitt endret. Klikk for å se endringene"
+        },
+        "activity": {
+            "en": "Your Activity at $date$ for $club_name$ has been changed. Click to see the changes",
+            "sw": "Din aktivitet kl. $date$ för $club_name$ på bana $court_name$ har ändrats. Klicka för att se ändringarna",
+            "dan": "Din aktivitet kl. $date$ for $club_name$ er blevet ændret. Klik for at se ændringerne",
+            "spa": "Tu actividad a las $date$ para $club_name$ ha sido cambiada. Haz clic para ver los cambios",
+            "ara": "تم تغيير نشاطك في $date$ لـ $club_name$. انقر لرؤية التغييرات",
+            "nor": "Din aktivitet kl. $date$ for $club_name$ har blitt endret. Klikk for å se endringene"
+        },
+        "tournament": {
+            "en": "Your Tournament at $date$ for $club_name$ at court $court_name$ has been changed. Click to see the changes",
+            "sw": "Din turnering kl. $date$ för $club_name$ på bana $court_name$ har ändrats. Klicka för att se ändringarna",
+            "dan": "Din turnering kl. $date$ for $club_name$ på bane $court_name$ er blevet ændret. Klik for at se ændringerne",
+            "spa": "Tu torneo a las $date$ para $club_name$ en la pista $court_name$ ha sido cambiado. Haz clic para ver los cambios",
+            "ara": "تم تغيير بطولتك في $date$ لـ $club_name$ في الملعب $court_name$. انقر لرؤية التغييرات",
+            "nor": "Din turnering kl. $date$ for $club_name$ på bane $court_name$ har blitt endret. Klikk for å se endringene"
+        }
+    }
+}
